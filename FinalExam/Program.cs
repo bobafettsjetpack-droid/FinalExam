@@ -4,7 +4,9 @@
 //Question4();
 //Question5();
 //Question6();
-Question7();
+//Question7();
+Question8();
+
 
 static void Question1()
 {
@@ -118,4 +120,20 @@ static void Question7()
         System.Console.WriteLine("You are not a teenager.");
         System.Console.WriteLine("You get the discount ticket price.");
     }
+}
+
+static void Question8()
+{
+    System.Console.Write("Enter the magic word: ");
+    string word = Console.ReadLine()!;
+    int i = 1;
+    while (word != "please")
+    {
+        i++;
+        System.Console.Write("Try again: ");
+        word = Console.ReadLine()!;
+
+    }
+
+    System.Console.WriteLine($"Correct! It took you {i} attempts.");
 }
