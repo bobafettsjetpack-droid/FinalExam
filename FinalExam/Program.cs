@@ -10,12 +10,15 @@
 using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices.Marshalling;
+using System.Security;
 
 //Question10();
 //Question11();
 //Question12();
 //Question13();
-Question14();
+//Question14();
+Question15();
+
 
 static void Question1()
 {
@@ -239,5 +242,30 @@ static void Question14()
     System.Console.WriteLine($"First letter: {word.Substring(0, 1)}");
     System.Console.WriteLine($"Last letter: {lastChar}");
 
+
+}
+
+static void Question15()
+{
+    string projectFolder = Path.GetFullPath(
+    Path.Combine(AppContext.BaseDirectory, "..", "..", ".."));
+    Directory.SetCurrentDirectory(projectFolder);
+
+
+    string[] favs = new string[3];
+
+    System.Console.Write("Favorite food 1: ");
+    favs[0] = Console.ReadLine()!;
+    System.Console.Write("Favorite food 2: ");
+    favs[1] = Console.ReadLine()!;
+    System.Console.Write("Favorite food 3: ");
+    favs[2] = Console.ReadLine()!;
+
+    File.WriteAllLines(projectFolder, favs);
+
+    System.Console.WriteLine("Saved to foods.txt. Here is what the file contains:");
+
+
+    
 
 }
