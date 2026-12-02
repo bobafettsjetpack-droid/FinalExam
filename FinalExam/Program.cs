@@ -7,12 +7,13 @@
 //Question7();
 //Question8();
 //Question9();
+using System.Globalization;
 using System.Runtime.InteropServices.Marshalling;
 
 //Question10();
 //Question11();
-Question12();
-
+//Question12();
+Question13();
 
 static void Question1()
 {
@@ -202,4 +203,24 @@ static double CelsiusToFahrenheit(double temp)
 {
     double conv = (temp * 9) / 5 + 32;
     return conv;
+}
+
+
+static void Question13()
+{
+    int[] num = new int[5];
+    int c = 1;
+    foreach (int n in num)
+    {
+        System.Console.Write($"Enter number {c}: ");
+        num[c-1] = Convert.ToInt32(Console.ReadLine());
+        c++;
+    } 
+    System.Console.WriteLine("In reverse order:");
+
+    for(int i = num.Length - 1; i >= 0; i--)
+    {
+        System.Console.WriteLine(num[i]);
+    }
+
 }
