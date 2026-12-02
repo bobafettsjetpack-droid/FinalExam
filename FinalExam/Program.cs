@@ -2,8 +2,8 @@
 //Question2();
 //Question3();
 //Question4();
-Question5();
-
+//Question5();
+Question6();
 
 
 static void Question1()
@@ -71,4 +71,33 @@ static void Question5()
 
     System.Console.WriteLine($"Area: {area:F2}");
 
+}
+
+static void Question6()
+{
+    System.Console.Write("Enter your score: ");
+    int score = Convert.ToInt32(Console.ReadLine());
+
+    if (score >=90)
+    {
+        System.Console.WriteLine($"Your grade is A.");
+    }
+    else if (score >=80)
+    {
+        System.Console.WriteLine($"Your grade is B.");
+    }
+    else if (score >= 70)
+    {
+        System.Console.WriteLine($"Your grade is C.");
+
+    }
+    else if (score >= 60)
+    {
+        System.Console.WriteLine($"Your grade is D.");
+    
+    }
+    else
+    {
+        System.Console.WriteLine($"Your grade is F.");
+    }
 }
