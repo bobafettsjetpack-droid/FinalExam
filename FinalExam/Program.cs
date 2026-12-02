@@ -1,22 +1,24 @@
-﻿//Question1();
-//Question2();
-//Question3();
-//Question4();
-//Question5();
-//Question6();
-//Question7();
-//Question8();
-//Question9();
-using System.Globalization;
+﻿using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices.Marshalling;
 using System.Security;
 
-//Question10();
-//Question11();
-//Question12();
-//Question13();
-//Question14();
+Question1();
+Question2();
+Question3();
+Question4();
+Question5();
+Question6();
+Question7();
+Question8();
+Question9();
+
+
+Question10();
+Question11();
+Question12();
+Question13();
+Question14();
 Question15();
 
 
@@ -264,7 +266,7 @@ static void Question15()
     File.WriteAllLines(projectFolder, favs);
 
     System.Console.WriteLine("Saved to foods.txt. Here is what the file contains:");
-
+    File.ReadAllText();
 
     
 
