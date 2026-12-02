@@ -6,9 +6,12 @@
 //Question6();
 //Question7();
 //Question8();
-using System.Numerics;
+//Question9();
+using System.Runtime.InteropServices.Marshalling;
 
-Question9();
+Question10();
+
+
 
 static void Question1()
 {
@@ -152,4 +155,20 @@ static void Question9()
 
     System.Console.WriteLine($"The sum of the numbers from 1 to {num} is {total}.");
 
+}
+
+static void Question10()
+{
+    string answer;
+    do
+    {
+        System.Console.Write("Enter a number: ");
+        double num = Convert.ToDouble(Console.ReadLine());
+        double multTwo = num * 2;
+        System.Console.WriteLine($"{num} doubled is {multTwo}.");
+        System.Console.Write("Go again? (y/n): ");
+        answer = Console.ReadLine()!;
+        
+    }while (answer == "y");
+    System.Console.WriteLine("Goodbye!");
 }
