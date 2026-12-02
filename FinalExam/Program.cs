@@ -5,8 +5,10 @@
 //Question5();
 //Question6();
 //Question7();
-Question8();
+//Question8();
+using System.Numerics;
 
+Question9();
 
 static void Question1()
 {
@@ -136,4 +138,18 @@ static void Question8()
     }
 
     System.Console.WriteLine($"Correct! It took you {i} attempts.");
+}
+
+static void Question9()
+{
+    System.Console.Write("Enter a positive whole number: ");
+    int num = Convert.ToInt32(Console.ReadLine());
+    int total = 0;
+    for (int i = 0; i <= num; i++)
+    {
+        total = total + i;
+    }
+
+    System.Console.WriteLine($"The sum of the numbers from 1 to {num} is {total}.");
+
 }
