@@ -8,12 +8,14 @@
 //Question8();
 //Question9();
 using System.Globalization;
+using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices.Marshalling;
 
 //Question10();
 //Question11();
 //Question12();
-Question13();
+//Question13();
+Question14();
 
 static void Question1()
 {
@@ -222,5 +224,20 @@ static void Question13()
     {
         System.Console.WriteLine(num[i]);
     }
+
+}
+
+static void Question14()
+{
+    System.Console.Write("Enter a word: ");
+    string word = Console.ReadLine()!;
+
+    char lastChar = word[word.Length - 1];
+
+    System.Console.WriteLine($"Length: {word.Length}");
+    System.Console.WriteLine($"Uppercase: {word.ToUpper()}");
+    System.Console.WriteLine($"First letter: {word.Substring(0, 1)}");
+    System.Console.WriteLine($"Last letter: {lastChar}");
+
 
 }
