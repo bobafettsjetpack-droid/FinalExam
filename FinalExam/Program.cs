@@ -10,7 +10,8 @@
 using System.Runtime.InteropServices.Marshalling;
 
 //Question10();
-Question11();
+//Question11();
+Question12();
 
 
 static void Question1()
@@ -189,3 +190,16 @@ static void Question11()
     }
 }
 
+static void Question12()
+{
+    System.Console.Write("Temperature in Celsius: ");
+    double cels = Convert.ToDouble(Console.ReadLine());
+    double fahr = CelsiusToFahrenheit(cels);
+    System.Console.WriteLine($"{cels} Celsius is {fahr} Fahrenheit.");
+}
+
+static double CelsiusToFahrenheit(double temp)
+{
+    double conv = (temp * 9) / 5 + 32;
+    return conv;
+}
