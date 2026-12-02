@@ -3,8 +3,8 @@
 //Question3();
 //Question4();
 //Question5();
-Question6();
-
+//Question6();
+Question7();
 
 static void Question1()
 {
@@ -99,5 +99,23 @@ static void Question6()
     else
     {
         System.Console.WriteLine($"Your grade is F.");
+    }
+}
+
+static void Question7()
+{
+    System.Console.Write("Enter your age: ");
+    int age = Convert.ToInt32(Console.ReadLine());
+
+    if (age >= 13 && age <= 19)
+    {
+        System.Console.WriteLine("You are a teenager.");
+        System.Console.WriteLine("You pay the regular ticket price.");
+    }
+
+    if (age <= 12 || age >= 65)
+    {
+        System.Console.WriteLine("You are not a teenager.");
+        System.Console.WriteLine("You get the discount ticket price.");
     }
 }
