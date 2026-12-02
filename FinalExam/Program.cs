@@ -1,6 +1,6 @@
 ﻿//Question1();
-Question2();
-
+//Question2();
+Question3();
 
 
 
@@ -23,4 +23,13 @@ static void Question2()
     System.Console.WriteLine($"Price: {price}");
     System.Console.WriteLine($"In stock: {inStock}");
 
+}
+
+static void Question3()
+{
+    System.Console.Write("What is your name? ");
+    string name = Console.ReadLine()!;
+    System.Console.Write("How old are you? ");
+    int age = Convert.ToInt32(Console.ReadLine());
+    System.Console.WriteLine($"Hello, {name}! Next year you will be {age + 1}.");
 }
