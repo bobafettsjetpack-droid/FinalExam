@@ -9,8 +9,8 @@
 //Question9();
 using System.Runtime.InteropServices.Marshalling;
 
-Question10();
-
+//Question10();
+Question11();
 
 
 static void Question1()
@@ -172,3 +172,20 @@ static void Question10()
     }while (answer == "y");
     System.Console.WriteLine("Goodbye!");
 }
+
+static void Question11()
+{
+    System.Console.Write("How many rows? ");
+    int rows = Convert.ToInt32(Console.ReadLine());
+    
+    for (int i = 1; i <= rows; i++)
+    {
+
+        for (int s = 1; s<= i; s++)
+        {
+            System.Console.Write("*");
+        }
+        System.Console.WriteLine();
+    }
+}
+
