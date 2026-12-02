@@ -1,6 +1,7 @@
 ﻿//Question1();
 //Question2();
-Question3();
+//Question3();
+Question4();
 
 
 
@@ -32,4 +33,29 @@ static void Question3()
     System.Console.Write("How old are you? ");
     int age = Convert.ToInt32(Console.ReadLine());
     System.Console.WriteLine($"Hello, {name}! Next year you will be {age + 1}.");
+}
+
+static void Question4()
+{
+    System.Console.Write("First whole number: ");
+    int num1 = Convert.ToInt32(Console.ReadLine());
+    System.Console.Write("Second whole number: ");
+    int num2 = Convert.ToInt32(Console.ReadLine());
+
+    int add = num1 + num2;
+    int sub = num1 - num2;
+    int mult = num1 * num2;
+    int div = num1 / num2;
+    int mod = num1 % num2;
+
+    System.Console.WriteLine($"{num1} + {num2} = {add}");
+    System.Console.WriteLine($"{num1} - {num2} = {sub}");
+
+    System.Console.WriteLine($"{num1} * {num2} = {mult}");
+
+    System.Console.WriteLine($"{num1} / {num2} = {div}");
+
+    System.Console.WriteLine($"{num1} % {num2} = {mod}");
+
+
 }
