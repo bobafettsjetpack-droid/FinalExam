@@ -1,7 +1,8 @@
 ﻿//Question1();
 //Question2();
 //Question3();
-Question4();
+//Question4();
+Question5();
 
 
 
@@ -57,5 +58,17 @@ static void Question4()
 
     System.Console.WriteLine($"{num1} % {num2} = {mod}");
 
+
+}
+
+static void Question5()
+{
+    System.Console.Write("Radius of the circle: ");
+    double rad = Convert.ToInt32(Console.ReadLine());
+
+    double radSquared = Math.Pow(rad, 2);
+    double area = Math.PI * radSquared;
+
+    System.Console.WriteLine($"Area: {area:F2}");
 
 }
