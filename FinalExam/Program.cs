@@ -266,7 +266,7 @@ static void Question15()
     File.WriteAllLines(projectFolder, favs);
 
     System.Console.WriteLine("Saved to foods.txt. Here is what the file contains:");
-    File.ReadAllText();
+    string[]
 
     
 
